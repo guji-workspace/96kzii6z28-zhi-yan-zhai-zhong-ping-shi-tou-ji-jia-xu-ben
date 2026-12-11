@@ -8,11 +8,11 @@ goal: v0.1
 vols: {total: null, registered: "", pages: null}
 source:
   root: ia
-  files: ["https://archive.org/download/hongloumeng-jiaxu-ncl-1961/21299_ncl.pdf"]
+  files: ["https://archive.org/details/1_20201215_20201215_1626（脂硯齋重評石頭記甲戌本（存十六回）_jp2.zip，519 张单叶二值图）"]
   pages: []
   chosen_by:
   chosen_on:
-  note: "IA hongloumeng-jiaxu-ncl-1961，PDF 280 页＝2 册：第1册 PDF 第1–140 页（1封面、2书衣内、3–138 对开页、139–140 封底），第2册 141–280。用户12-11定：先只做第1册。"
+  note: "12-11 用户定底本=IA 二值本（单叶 2480×3509，无水印，字≈100px）。页序（0 起）：0 丛刊书名页、1 书衣、2–9 前附（目录、题诗等）、10–259 回1–8（第1册）、260 起回13（第2册，至 518）。NCL 彩色本仅留作朱批颜色分层的参照。用户12-11定：先只做第1册。"
 reference: {source: "", file: "", line_is_column: null, reference_trust: null, accuracy: "", decided_by: null, on: null}
 approvals: {g0: {on: 2026-12-11, by: Sheldon, scope: "底本=台湾国图1961影印全本；先行册只做第1册；一揽子开书授权同意"}}            # 开书授权（范围只限本书），见 guji-agent skill guji-new-book 第 3 节
 steps:
