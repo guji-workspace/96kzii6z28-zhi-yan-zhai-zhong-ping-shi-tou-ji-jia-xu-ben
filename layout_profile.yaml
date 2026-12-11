@@ -1,0 +1,15 @@
+# 脂硯齋重評石頭記（甲戌本，1961臺灣商務影印本）（96kzii6z28）版式档案：这本书「长什么样」，只写事实不写开关。试跑叠图后再改。
+layout_profile:
+  script:                       # 刻本 | 写本 | 抄本 | 石印 …
+  image:                        # 一图一半叶 | 合扫对开 …
+  grid:                         # fixed（有界行格）| free
+  slots_per_col:                # 每列字数；变动写 null 并在下面说明
+  cols_per_page:
+  frame:                        # 四周單边 | 左右雙邊 …
+  banxin:
+  jiazhu:                       # 有无双行小注、占比
+  big_char_pages:               # 序文等大字页：页范围、列数、每列字数（按页行款要核列数与字数）
+  toc:
+  page_kinds: [cover, body]
+  reference:                    # 参校本来源、是否 OCR 稿
+  seg_set:
