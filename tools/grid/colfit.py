@@ -1,4 +1,4 @@
-import glob,numpy as np,cv2,sys
+import os,glob,numpy as np,cv2,sys
 from PIL import Image
 fs=sorted(glob.glob(''+os.environ.get('HLM_JP2','/tmp/hlm/A/*')+'/*.jp2'))
 def boxes(i):
